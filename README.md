@@ -1,9 +1,13 @@
 # 用Rasterio读取并显示Sentinel-2影像的红、绿、蓝、近红外波段
 
 ## 1、导入函数库
-<img width="306" height="60" alt="image" src="https://github.com/user-attachments/assets/36355ad2-52fe-46c1-9e8a-1e00ec35af80" />
-
-
+```
+import rasterio
+import matplotlib.pyplot as plt
+import numpy as np
+import os
+from rasterio.windows import Window
+```
 ## 2、读取红、绿、蓝、近红外波段
 <img width="1562" height="231" alt="image" src="https://github.com/user-attachments/assets/20d9a4fa-0eae-493e-af7f-c7c70ce54ba2" />
 
